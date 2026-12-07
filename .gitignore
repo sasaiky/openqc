@@ -1,0 +1,9 @@
+node_modules/
+*.tmp
+*.lnk
+*.qcreport
+!samples/*.qcreport
+dist/
+/质检 Logo 方案/
+/assets/qc-logo.*
+

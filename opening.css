@@ -1,0 +1,25 @@
+.opening{border-collapse:collapse;table-layout:fixed;width:100%;font:12px/1.28 "Microsoft YaHei",sans-serif;color:#151515;background:white}
+.opening td{box-sizing:border-box;padding:5px 3px;border:1px solid #d6dbe2;white-space:pre-line;overflow-wrap:anywhere;text-align:center;vertical-align:middle}
+.opening .title{font:bold 15px/1.25 "Microsoft YaHei",sans-serif;color:white;background:#386cf8}
+.opening .label{color:#616b79;background:#f8f9fb;font-size:.93em}
+.opening .summary,.opening .section,.opening .stats{text-align:left;font-weight:bold;padding:7px 3px}
+.opening .summary{background:#bfcef8}.opening .section{background:#e2ebff}.opening .stats{background:#e0e1e4}
+.opening .gap{padding:0;height:7px;background:#e1e2fa}
+.opening .fail{color:#a40000;background:#ffb6bc;font-weight:bold}
+:root{--qc-pass-bg:#d0f4c4;--qc-pass-ink:#216923}
+.opening .pass{color:var(--qc-pass-ink);background:var(--qc-pass-bg);font-weight:bold}
+.opening :is(.pass,.fail) select{background-color:transparent;color:inherit}
+.opening :is(.pass,.fail) option{background-color:Canvas;color:CanvasText}
+.opening .left{text-align:left}
+.opening .content-title{background:#f5f5f6;font-weight:600}
+.opening .photo{height:calc(var(--report-photo-size) + 12px);padding:6px}
+.opening .photo img{display:block;width:auto;height:auto;max-width:min(100%,var(--report-photo-size));max-height:var(--report-photo-size);object-fit:contain;margin:auto}
+.opening .control{text-align:left;background:#fafafa}
+.opening td input,.opening td select,.opening td textarea{font:inherit;min-width:0;padding:4px}
+@media print{
+ .opening{font-size:7.5pt;line-height:1.2;margin:0}
+ .opening td{padding:2.8pt 2pt}
+ .opening td.photo{padding:6px}
+ .opening .title{font-size:10pt}
+ .opening tr{break-inside:avoid}
+}

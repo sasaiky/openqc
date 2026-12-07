@@ -1,0 +1,607 @@
+{
+  "version": 1,
+  "kind": "template",
+  "id": "pallet-ac",
+  "name": "手动搬运车AC 质检清单 Pallet Truck QC Checklist",
+  "model": "AC",
+  "category": "手动搬运车",
+  "groups": [
+    {
+      "id": "g1",
+      "name": "包装、资料检查Packaging and Documentation Check",
+      "items": [
+        {
+          "id": "g1-1",
+          "name": "铭牌标贴 Lables",
+          "description": "检查铭牌标贴是否完好，共4张(手柄警示贴、车架两侧贴纸、托盘贴)\nCheck if the Lable is intact，4Pcs",
+          "hidden": false,
+          "photos": true,
+          "fields": [
+            {
+              "id": "f1",
+              "label": "核对内容 · 外观完好、尺寸正确、内容正确 Appearance intact, dimensions correct, content accurate",
+              "type": "check"
+            },
+            {
+              "id": "f2",
+              "label": "核对内容 · 覆膜不干胶贴纸 Laminated Self-Adhesive Sticker",
+              "type": "check"
+            },
+            {
+              "id": "f3",
+              "label": "核对内容 · 内容清晰 Content is clear and legible.",
+              "type": "check"
+            }
+          ],
+          "rules": {
+            "comment": false,
+            "score": false,
+            "photo": false,
+            "count": 4
+          }
+        },
+        {
+          "id": "g1-2",
+          "name": "合格证、说明书 Documentation",
+          "description": "请确保包装内包含以下物品：合格证、说明书。\nPlease ensure the following items are included in the packaging: Compliance Certificate, Instruction Manual.",
+          "hidden": false,
+          "photos": true,
+          "fields": [
+            {
+              "id": "f1",
+              "label": "合格证Certificate of Compliance · 无遗漏 Nothing Missing",
+              "type": "check"
+            },
+            {
+              "id": "f2",
+              "label": "合格证Certificate of Compliance · 版面正确；内容正确 Correct Layout；Accurate Content",
+              "type": "check"
+            },
+            {
+              "id": "f6",
+              "label": "合格证Certificate of Compliance · 漏放 Missing Items",
+              "type": "check"
+            },
+            {
+              "id": "f7",
+              "label": "合格证Certificate of Compliance · 破损 Damaged",
+              "type": "check"
+            },
+            {
+              "id": "f8",
+              "label": "合格证Certificate of Compliance · 打印效果差;裁剪效果差 Poor Print Quality； Poor Cutting",
+              "type": "check"
+            },
+            {
+              "id": "f9",
+              "label": "合格证Certificate of Compliance · 版面与要求不一致  Layout Does Not Meet Specifications",
+              "type": "check"
+            },
+            {
+              "id": "f10",
+              "label": "合格证Certificate of Compliance · 序列号错误 Incorrect Serial Number",
+              "type": "check"
+            },
+            {
+              "id": "f11",
+              "label": "合格证Certificate of Compliance · 打字偏移严重 Severe Text Misalignment",
+              "type": "check"
+            },
+            {
+              "id": "f12",
+              "label": "合格证Certificate of Compliance · 材质差 Poor Quality Material",
+              "type": "check"
+            },
+            {
+              "id": "f3",
+              "label": "说明书Instruction Manual · 无遗漏 Nothing Missing",
+              "type": "check"
+            },
+            {
+              "id": "f4",
+              "label": "说明书Instruction Manual · 版面正确 Correct Layout",
+              "type": "check"
+            },
+            {
+              "id": "f13",
+              "label": "说明书Instruction Manual · 漏放 Missing Items",
+              "type": "check"
+            },
+            {
+              "id": "f14",
+              "label": "说明书Instruction Manual · 破损 Damaged",
+              "type": "check"
+            },
+            {
+              "id": "f15",
+              "label": "说明书Instruction Manual · 打印效果差；裁剪效果差 Poor Print Quality； Poor Cutting",
+              "type": "check"
+            },
+            {
+              "id": "f16",
+              "label": "说明书Instruction Manual · 版面与要求不一致  Layout Does Not Meet Specifications",
+              "type": "check"
+            },
+            {
+              "id": "f17",
+              "label": "说明书Instruction Manual · 材质差 Poor Quality Material",
+              "type": "check"
+            },
+            {
+              "id": "f5",
+              "label": "序列号Serial No. · 序列号一致 Serial numbers match",
+              "type": "check"
+            }
+          ],
+          "rules": {}
+        },
+        {
+          "id": "g1-3",
+          "name": "车架纸皮包装 Frame Packaging",
+          "description": "检查车架的纸皮包装。\nInspect the corrugated paper packaging of the manual pallet truck's frame.",
+          "hidden": false,
+          "photos": true,
+          "fields": [
+            {
+              "id": "f1",
+              "label": "核对内容 · 完好 Intact",
+              "type": "check"
+            },
+            {
+              "id": "f2",
+              "label": "核对内容 · 印刷内容清晰、正确 Printing is clear and correct.",
+              "type": "check"
+            },
+            {
+              "id": "f3",
+              "label": "核对内容 · 内附气泡膜包裹 Cushioned with internal bubble wrap",
+              "type": "check"
+            },
+            {
+              "id": "f4",
+              "label": "核对内容 · 胶带固定 Secured with tape",
+              "type": "check"
+            }
+          ],
+          "rules": {}
+        },
+        {
+          "id": "g1-4",
+          "name": "托盘 Pallet",
+          "description": "检查托盘(打托+H型固定条)\nInspect the pallet",
+          "hidden": false,
+          "photos": true,
+          "fields": [
+            {
+              "id": "f1",
+              "label": "核对内容 · 加厚托盘完好无异常 The reinforced pallet is intact and without abnormalities",
+              "type": "check"
+            }
+          ],
+          "rules": {}
+        },
+        {
+          "id": "g1-5",
+          "name": "叉腿包装 Fork Leg Packaging",
+          "description": "检查叉腿包装\nInspect the fork leg packaging.",
+          "hidden": false,
+          "photos": true,
+          "fields": [
+            {
+              "id": "f1",
+              "label": "核对内容 · 完好 Intact",
+              "type": "check"
+            },
+            {
+              "id": "f2",
+              "label": "核对内容 · 内附气泡膜包裹 Cushioned with internal bubble wrap",
+              "type": "check"
+            },
+            {
+              "id": "f3",
+              "label": "核对内容 · 纸皮包装 Corrugated Paper Packaging",
+              "type": "check"
+            },
+            {
+              "id": "f4",
+              "label": "核对内容 · 胶带固定 Secured with tape",
+              "type": "check"
+            }
+          ],
+          "rules": {}
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "name": "外观检查 Visual Inspection",
+      "items": [
+        {
+          "id": "g2-1",
+          "name": "色差 Color Match",
+          "description": "与色板进行对比，颜色是否接近\nInspect for any color difference by comparing the product with the standard color swatch. The color must be a close match.",
+          "hidden": false,
+          "photos": true,
+          "fields": [
+            {
+              "id": "f1",
+              "label": "核对内容 · 有色差There is a color deviation.",
+              "type": "check"
+            },
+            {
+              "id": "f2",
+              "label": "核对内容 · 漆面完好",
+              "type": "check"
+            }
+          ],
+          "rules": {}
+        },
+        {
+          "id": "g2-2",
+          "name": "车架 Chassis",
+          "description": "",
+          "hidden": false,
+          "photos": true,
+          "fields": [
+            {
+              "id": "f1",
+              "label": "logo凸字  Embossed logo · 清晰且凸出均匀 Sharp and uniformly protruding.",
+              "type": "check"
+            },
+            {
+              "id": "f2",
+              "label": "logo凸字  Embossed logo · 不清晰 Not clear.",
+              "type": "check"
+            },
+            {
+              "id": "f6",
+              "label": "logo凸字  Embossed logo · 凸出不均匀 Unevenly raised.",
+              "type": "check"
+            },
+            {
+              "id": "f3",
+              "label": "一体式大油缸One-piece large hydraulic cylinder. · 完好无异响 Intact and no abnormal noise.",
+              "type": "check"
+            },
+            {
+              "id": "f4",
+              "label": "一体式大油缸One-piece large hydraulic cylinder. · 漏油 Oil leak",
+              "type": "check"
+            },
+            {
+              "id": "f7",
+              "label": "一体式大油缸One-piece large hydraulic cylinder. · 异响 Abnormal noise",
+              "type": "check"
+            },
+            {
+              "id": "f5",
+              "label": "车架两侧黑色端盖Black end caps on both sides of the chassis. · 齐全并完好 omplete and in good condition.",
+              "type": "check"
+            }
+          ],
+          "rules": {}
+        },
+        {
+          "id": "g2-3",
+          "name": "叉腿 Fork legs",
+          "description": "检查叉腿外观、叉腿底部、叉头、拉杆、加强筋",
+          "hidden": false,
+          "photos": true,
+          "fields": [
+            {
+              "id": "f1",
+              "label": "叉腿Fork legs · 一体式钢板压弯 Made from a single piece of press-bent steel plate",
+              "type": "check"
+            },
+            {
+              "id": "f2",
+              "label": "叉腿Fork legs · 压弯部分时不低于50mm宽度 The width of the bent section is no less than 50mm.",
+              "type": "check"
+            },
+            {
+              "id": "f9",
+              "label": "叉腿Fork legs · 凹凸槽\\光滑平面 Grooved / Smooth surface",
+              "type": "check"
+            },
+            {
+              "id": "f10",
+              "label": "叉腿Fork legs · 有多余凸起条纹 Has excess raised streaks / ribs",
+              "type": "check"
+            },
+            {
+              "id": "f11",
+              "label": "叉腿Fork legs · 叉腿封板满焊 The fork leg end plates are fully welded.",
+              "type": "check"
+            },
+            {
+              "id": "f12",
+              "label": "叉腿Fork legs · 叉腿钢板厚度达标：喷塑前3.75mm；喷塑后4mm Fork leg steel plate thickness meets standard: 3.75mm befor",
+              "type": "check"
+            },
+            {
+              "id": "f13",
+              "label": "叉腿Fork legs · 叉腿与车架底部连接处为封闭C型钢 Connection at chassis base: closed C-channel.",
+              "type": "check"
+            },
+            {
+              "id": "f3",
+              "label": "叉头Fork head · 圆润尖头 The fork head has a rounded tip for added safety.",
+              "type": "check"
+            },
+            {
+              "id": "f4",
+              "label": "叉头Fork head · 每个叉头上的2个窗口完好，无瑕疵 The 2 windows on each fork head are intact and flawless.",
+              "type": "check"
+            },
+            {
+              "id": "f14",
+              "label": "叉头Fork head · 叉头和叉腿无焊接 Fork head and fork leg are not welded.",
+              "type": "check"
+            },
+            {
+              "id": "f5",
+              "label": "搬运车加强筋焊接长度标准Standard welding length for the pallet truck's reinforcement ribs · 550车架的内侧是82cm，外侧92cm For the 550 frame, the inner side is 82cm, and the outer side is 92cm.",
+              "type": "check"
+            },
+            {
+              "id": "f6",
+              "label": "搬运车加强筋焊接长度标准Standard welding length for the pallet truck's reinforcement ribs · 685车架的内侧是87cm，外侧97cm For the 685 frame, the inner side is 87cm, and the outer side is 97cm.",
+              "type": "check"
+            },
+            {
+              "id": "f15",
+              "label": "搬运车加强筋焊接长度标准Standard welding length for the pallet truck's reinforcement ribs · 全部满焊 All are fully welded.",
+              "type": "check"
+            },
+            {
+              "id": "f7",
+              "label": "拉杆Tie Rod · 完好 Intact",
+              "type": "check"
+            },
+            {
+              "id": "f8",
+              "label": "拉杆Tie Rod · 拉杆钢管厚度：2.5mm  Tie rod steel tube thickness: 2.5mm",
+              "type": "check"
+            },
+            {
+              "id": "f16",
+              "label": "拉杆Tie Rod · 拉杆头和拉杆之间有黑色橡胶垫片 Black rubber gasket between tie rod end and tube.",
+              "type": "check"
+            }
+          ],
+          "rules": {}
+        },
+        {
+          "id": "g2-4",
+          "name": "手柄 Handle",
+          "description": "检查手柄，无明显链条撞击声，起重达标，按压正常。\nCheck the handle, no obvious chain rattling noise, lifting capacity meets standard, pressing normal.",
+          "hidden": false,
+          "photos": true,
+          "fields": [
+            {
+              "id": "f1",
+              "label": "核对内容 · 外观无瑕疵 No flaws on the appearance.",
+              "type": "check"
+            },
+            {
+              "id": "f2",
+              "label": "核对内容 · 黑色全包手柄 Fully enclosed black handle.",
+              "type": "check"
+            },
+            {
+              "id": "f3",
+              "label": "核对内容 · 底部带手柄护板 Bottom equipped with handle guard plate.",
+              "type": "check"
+            },
+            {
+              "id": "f4",
+              "label": "核对内容 · 内部的链条有防撞胶管 The internal chain has anti-collision rubber sleeves.",
+              "type": "check"
+            },
+            {
+              "id": "f5",
+              "label": "核对内容 · 有异响 There is abnormal noise.",
+              "type": "check"
+            }
+          ],
+          "rules": {}
+        },
+        {
+          "id": "g2-5",
+          "name": "锻造摇臂 Forged Rocker Arm",
+          "description": "检查锻造摇臂---2吨、3吨 均为热锻造摇臂。\nInspect the forged rocker arm --- Both the 2-ton and 3-ton models feature hot-forged rocker arms.",
+          "hidden": false,
+          "photos": true,
+          "fields": [
+            {
+              "id": "f1",
+              "label": "核对内容 · 摇臂钢管和车身之间有垫片 There is a shim between the rocker arm steel tube and the vehicle body.",
+              "type": "check"
+            },
+            {
+              "id": "f2",
+              "label": "核对内容 · 支撑板和摇臂之间有垫片 There is a shim between the support plate and the rocker arm.",
+              "type": "check"
+            },
+            {
+              "id": "f3",
+              "label": "核对内容 · 支撑板完好 The support plate is intact.",
+              "type": "check"
+            },
+            {
+              "id": "f4",
+              "label": "核对内容 · 2吨、3吨为黑色热锻造摇臂 The 2-ton and 3-ton models have black hot-forged rocker arms.",
+              "type": "check"
+            }
+          ],
+          "rules": {}
+        },
+        {
+          "id": "g2-6",
+          "name": "焊接处 Weld Seam",
+          "description": "检查全车焊接处，全车焊点滑平整，焊接连贯无裂缝等缺陷。\nCheck all vehicle welds: must be smooth, continuous, and free of cracks/defects.",
+          "hidden": false,
+          "photos": true,
+          "fields": [],
+          "rules": {}
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "name": "配置检查Configuration Check",
+      "items": [
+        {
+          "id": "g3-1",
+          "name": "产品测试 Product test",
+          "description": "每个规格都需要拍摄测试视频\nA test video must be recorded for each specification",
+          "hidden": false,
+          "photos": true,
+          "fields": [
+            {
+              "id": "f1",
+              "label": "核对内容 · 完好，无卡顿，无异响，负载无异常 In good condition: no sticking, no abnormal noise, no abnormality under load.",
+              "type": "check"
+            },
+            {
+              "id": "f2",
+              "label": "核对内容 · 转向功能完好 Steering functions properly.",
+              "type": "check"
+            },
+            {
+              "id": "f3",
+              "label": "核对内容 · 车轮顺滑 Wheels roll smoothly.",
+              "type": "check"
+            },
+            {
+              "id": "f4",
+              "label": "核对内容 · 操作省力 Lifting requires minimal effort.",
+              "type": "check"
+            },
+            {
+              "id": "f5",
+              "label": "核对内容 · 升降功能完好 Hoisting system is fully operational.",
+              "type": "check"
+            }
+          ],
+          "rules": {}
+        },
+        {
+          "id": "g3-2",
+          "name": "轮子 Wheel",
+          "description": "检查所有轮子。\nCheck all wheels.",
+          "hidden": false,
+          "photos": true,
+          "fields": [
+            {
+              "id": "f1",
+              "label": "核对内容 · 承重轮有轴承 Load wheel is equipped with a bearing.",
+              "type": "check"
+            },
+            {
+              "id": "f2",
+              "label": "核对内容 · 转向轮尺寸为50x180mm Steering wheel dimensions: 50x180mm.",
+              "type": "check"
+            },
+            {
+              "id": "f3",
+              "label": "核对内容 · 承重轮尺寸为70x80mm Load wheel dimensions: 70x80mm.",
+              "type": "check"
+            },
+            {
+              "id": "f4",
+              "label": "核对内容 · 叉头有辅助轮(爬坡轮) The fork head is equipped with an auxiliary wheel (climbing wheel).",
+              "type": "check"
+            },
+            {
+              "id": "f5",
+              "label": "核对内容 · 黑色纯PU轮或纯尼龙轮 Black polyurethane wheel or nylon wheel.",
+              "type": "check"
+            }
+          ],
+          "rules": {}
+        },
+        {
+          "id": "g3-3",
+          "name": "其他配件 Other Parts",
+          "description": "检查D字轮架、轮架装链板、支撑板、手柄固定销。\nCheck: D-handle wheel bracket, chain plate on bracket, support plate, and handle fixing pin.",
+          "hidden": false,
+          "photos": true,
+          "fields": [
+            {
+              "id": "f1",
+              "label": "D字轮架D-handle wheel bracket · 完好 Intact",
+              "type": "check"
+            },
+            {
+              "id": "f2",
+              "label": "轮架装链板Chain plate mounted on wheel bracket · 完好 Intact",
+              "type": "check"
+            },
+            {
+              "id": "f3",
+              "label": "支撑板Support plate · 完好 Intact",
+              "type": "check"
+            },
+            {
+              "id": "f4",
+              "label": "手柄固定销Handle fixing pin · 完好Intact",
+              "type": "check"
+            }
+          ],
+          "rules": {}
+        },
+        {
+          "id": "g3-4",
+          "name": "测量尺寸 Check dimensions.",
+          "description": "测量车身长度；手柄距地高度；货叉的长度；\nMeasure the vehicle body length; handle height from the ground; fork length.\n测量货叉内宽、外宽；\nMeasure the inner width and outer width of the forks.\n测量货叉钢板厚度；\nMeasure the fork steel plate thickness.\n测量货叉距地高度 (最低高度:8.5cm，最高高度:19.5cm)\nMeasure the fork ground clearance (Minimum height: 8.5cm, Maximum height: 19.5cm).",
+          "hidden": false,
+          "photos": true,
+          "fields": [
+            {
+              "id": "m1",
+              "label": "车身长度",
+              "type": "text"
+            },
+            {
+              "id": "m2",
+              "label": "手柄距地高度",
+              "type": "text"
+            },
+            {
+              "id": "m3",
+              "label": "货叉长度",
+              "type": "text"
+            },
+            {
+              "id": "m4",
+              "label": "货叉内宽",
+              "type": "text"
+            },
+            {
+              "id": "m5",
+              "label": "货叉外宽",
+              "type": "text"
+            },
+            {
+              "id": "m6",
+              "label": "货叉钢板厚度",
+              "type": "text"
+            },
+            {
+              "id": "m7",
+              "label": "最低离地高度",
+              "type": "text"
+            },
+            {
+              "id": "m8",
+              "label": "最高离地高度",
+              "type": "text"
+            }
+          ],
+          "rules": {}
+        }
+      ]
+    }
+  ]
+}
